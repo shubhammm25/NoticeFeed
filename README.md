@@ -38,18 +38,20 @@ No npm installation or build step is required.
    - **API:** requests only the selected author's posts using `?userId=<id>`.
 7. Loading, error, and empty states are displayed to the user. Technical errors are logged to the browser console.
 
-## 6. Screenshots for submission
-Capture genuine screenshots from your running browser and place them in the `screenshots/` folder. Suggested filenames:
+## 6. Project screenshots
+The following screenshots show the NoticeFeed interface in its loaded and loading states. They are stored in the `screenshots/` folder and embedded below so they are visible directly on GitHub.
 
-| Screenshot | What to capture |
-|---|---|
-| `loading.png` | Loading indicator while requests are in progress |
-| `loaded.png` | Notice cards with author names and pagination |
-| `error.png` | Friendly error state after simulating a failed request |
-| `network.png` | DevTools Network panel showing both GET requests, status codes and transferred/resource sizes |
-| `api-filter.png` | Browser Network panel showing `/posts?userId=3` |
+### Loaded community notices
+This screenshot shows the notice cards, author dropdown, API filter mode, and the community notice board after the data has loaded.
 
-To capture the loading state, temporarily enable **Slow 3G** in DevTools → Network and reload the page. For the error state, select **Offline** in DevTools → Network and reload; then take a screenshot. Restore **No throttling** and reconnect afterward.
+![NoticeFeed loaded community notices](screenshots/noticefeed-loaded.png)
+
+### Loading state
+This screenshot shows the loading indicator and message while NoticeFeed retrieves community updates from the API.
+
+![NoticeFeed loading state](screenshots/noticefeed-loading.png)
+
+Additional evidence that may be useful for submission includes an error-state screenshot and DevTools Network screenshots showing the `posts` and `users` requests and the `/posts?userId=3` API-filter request. To capture the loading state again, temporarily enable **Slow 3G** in DevTools → Network and reload the page. For the error state, select **Offline** in DevTools → Network and reload; then take a screenshot. Restore **No throttling** and reconnect afterward.
 
 For Task 2, open DevTools → Network, reload the page, select the `posts` and `users` requests, and capture their status and size columns. The exact transferred sizes may vary by browser and compression.
 
