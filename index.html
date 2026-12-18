@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NoticeFeed community notice board powered by JSONPlaceholder." />
+  <title>NoticeFeed | Community Notice Board</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <button id="theme-toggle" class="theme-toggle"
+        type="button" aria-label="Switch to dark mode">
+  <span id="theme-icon">🌙</span>
+  <span id="theme-label">Dark mode</span>
+</button>
+    <a class="brand" href="#" aria-label="NoticeFeed home">
+      <span class="brand-mark">N</span>
+      <span>notice<span class="brand-accent">feed</span></span>
+    </a>
+    <span class="topbar-note"><span class="live-dot"></span> COMMUNITY UPDATES</span>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">YOUR COMMUNITY, IN THE LOOP</p>
+        <h1>Good things happen<br><span>when we're connected.</span></h1>
+        <p class="hero-description">The latest notices and updates from your neighbourhood, all in one place.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-circle circle-one"></div><div class="art-circle circle-two"></div>
+        <div class="notice-illustration"><span class="pin">✦</span><div class="paper-line wide"></div><div class="paper-line"></div><div class="paper-line short"></div><div class="paper-stamp">NEWS</div></div>
+      </div>
+    </section>
+
+    <section class="board-heading">
+      <div>
+        <p class="eyebrow">THE NOTICEBOARD</p>
+        <h2>Community notices</h2>
+        <p class="muted" id="result-summary">Fetching the latest updates…</p>
+      </div>
+      <div class="board-icon" aria-hidden="true">▤</div>
+    </section>
+
+    <section class="toolbar" aria-label="Notice filters">
+      <label class="filter-label" for="author-filter">SHOW NOTICES BY
+        <select id="author-filter">
+          <option value="all">All authors</option>
+        </select>
+      </label>
+      <div class="mode-control">
+        <span class="mode-caption">FILTER MODE</span>
+        <div class="segmented" role="group" aria-label="Filter mode">
+          <button class="mode-button active" id="browser-mode" type="button" aria-pressed="true">Browser</button>
+          <button class="mode-button" id="server-mode" type="button" aria-pressed="false">API</button>
+        </div>
+      </div>
+    </section>
+
+    <div id="status-area" aria-live="polite">
+      <section class="state-card loading-state">
+        <div class="spinner"></div>
+        <h3>Gathering your community updates</h3>
+        <p>Please wait while we fetch the latest notices.</p>
+      </section>
+    </div>
+
+    <section id="notice-section" hidden>
+      <div id="notice-list" class="notice-grid"></div>
+      <nav class="pagination" aria-label="Notice pages">
+        <button id="prev-button" class="page-button" type="button">← Previous</button>
+        <span id="page-indicator" class="page-indicator">Page 1 of 1</span>
+        <button id="next-button" class="page-button primary" type="button">Next →</button>
+      </nav>
+    </section>
+
+    <footer>
+      <span>NoticeFeed <span class="footer-dot">•</span> Keeping neighbours connected.</span>
+      <span>Demo data provided by JSONPlaceholder</span>
+    </footer>
+  </main>
+</body>
+</html>

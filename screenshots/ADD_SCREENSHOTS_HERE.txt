@@ -1,0 +1,1 @@
+Add your genuine browser screenshots here: loading.png, loaded.png, error.png, network.png, api-filter.png.
